@@ -1,0 +1,5 @@
+/target
+.env
+results
+mnemonics.txt
+.claude
